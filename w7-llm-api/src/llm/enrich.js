@@ -45,7 +45,8 @@ async function providerCall(messages) {
       break;
     } catch (error) {
       if (!isRetryable(error) || attempt === 2) throw error;
-      const retryAfter = Number(error.headers?.["retry-after"]);
+      const retryHeader = typeof error.headers?.get === "function" ? error.headers.get("retry-after") : error.headers?.["retry-after"];
+      const retryAfter = Number(retryHeader);
       const delay = Number.isFinite(retryAfter) && retryAfter > 0
         ? retryAfter * 1000
         : (1000 * (2 ** attempt)) + jitter();
@@ -68,7 +69,7 @@ async function providerCall(messages) {
 
 export async function enrichBook(book) {
   if (process.env.LLM_STUB === "1") {
-    return { ...fallbackResult, category: "other", summary: "Stub response for local API testing.", quality_flags: ["unclear_category"], mode: "stub" };
+    return { ...fallbackResult, category: "other", summary: "Stub response for local API testing.", quality_flags: ["unclear_category"] };
   }
 
   if (!process.env.LLM_API_KEY) throw new Error("LLM_API_KEY is missing; add it to .env");
