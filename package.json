@@ -1,0 +1,14 @@
+{
+  "name": "flyrank-w5-polite-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A polite, cached Books to Scrape pipeline for FlyRank W5 Assignment A9",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "zod": "^3.24.2"
+  }
+}
