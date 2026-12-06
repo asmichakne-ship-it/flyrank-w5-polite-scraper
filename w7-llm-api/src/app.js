@@ -19,7 +19,7 @@ app.post("/enrich", async (req, res) => {
   }
 
   if (process.env.LLM_ENABLED === "false") {
-    return res.json({ ...fallbackResult, mode: "disabled" });
+    return res.json(fallbackResult);
   }
 
   try {
