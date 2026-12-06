@@ -4,7 +4,7 @@ import { fetchHtml } from "./cache.js";
 import { bookSchema, normalizePrice } from "./schema.js";
 
 function cleanText(value) {
-  return value?.replace(/\\s+/g, " ").trim() ?? "";
+  return value?.replace(/\s+/g, " ").trim() ?? "";
 }
 
 export async function discoverBooks() {
