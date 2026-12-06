@@ -35,7 +35,7 @@ export async function discoverBooks() {
 }
 
 function extractRating($) {
-  const classes = ($("p.star-rating").attr("class") || "").split(/\\s+/);
+  const classes = ($("p.star-rating").attr("class") || "").split(/\s+/);
   return classes.find((name) => ["One", "Two", "Three", "Four", "Five"].includes(name)) || "";
 }
 
