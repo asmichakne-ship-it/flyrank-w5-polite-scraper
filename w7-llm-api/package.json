@@ -1,0 +1,19 @@
+{
+  "name": "flyrank-w7-llm-enrichment-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "hello": "node --env-file=.env src/llm/hello.js",
+    "eval": "node --env-file=.env evals/run.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.86.1",
+    "zod": "^3.24.2"
+  }
+}
