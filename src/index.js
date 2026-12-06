@@ -6,7 +6,7 @@ import { addBrokenTestUrl, discoverBooks, scrapeBook } from "./scraper.js";
 
 async function writeJson(fileName, value) {
   await fs.mkdir(OUTPUT_DIR, { recursive: true });
-  await fs.writeFile(path.join(OUTPUT_DIR, fileName), `${JSON.stringify(value, null, 2)}\\n`, "utf8");
+  await fs.writeFile(path.join(OUTPUT_DIR, fileName), `${JSON.stringify(value, null, 2)}\n`, "utf8");
 }
 
 async function main() {
