@@ -1,0 +1,10 @@
+[
+  {"id":"science-book","input":{"title":"A Brief History of Time","price_gbp":9.99,"availability_text":"In stock","description":"A popular science book exploring cosmology and the nature of time."},"expected_category":"science"},
+  {"id":"travel-guide","input":{"title":"Walking in the Alps","price_gbp":11.5,"availability_text":"In stock","description":"A guide to walking routes and travel in the Alps."},"expected_category":"travel"},
+  {"id":"biography","input":{"title":"The Life of Ada Lovelace","price_gbp":8.25,"availability_text":"In stock","description":"A biography of mathematician Ada Lovelace."},"expected_category":"biography"},
+  {"id":"poetry","input":{"title":"Collected Poems","price_gbp":6.5,"availability_text":"In stock","description":"A collection of poems by a contemporary writer."},"expected_category":"poetry"},
+  {"id":"mystery","input":{"title":"The Locked Room","price_gbp":7.99,"availability_text":"In stock","description":"A detective investigates a mysterious locked-room crime."},"expected_category":"mystery"},
+  {"id":"history","input":{"title":"The Roman Empire","price_gbp":14,"availability_text":"In stock","description":"A historical account of the Roman Empire."},"expected_category":"history"},
+  {"id":"ambiguous","input":{"title":"Blue","price_gbp":5,"availability_text":"In stock","description":"A short book called Blue."},"expected_category":"other"},
+  {"id":"unsure-empty","input":{"title":"Untitled Notes","price_gbp":4,"availability_text":"Only 1 left","description":null},"expected_category":"other"}
+]
